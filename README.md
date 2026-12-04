@@ -4,7 +4,7 @@
 
 Hi there,
 
-- 🎤 I'm Oliver Quynh, from Vietnam.
+- 🎤 I'm Quynh, from Vietnam.
 - 💻 I work as a full stack web developer.
 - 💖 I really enjoy working with the LEMP+Node stack on Ubuntu.
 - 📚 My next journey is to explore Go, AI, Cloud and DevOps.
