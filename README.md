@@ -1,30 +1,31 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=oliverquynh" alt="oliverquynh" /> </p>
+## Hi there, I'm Quỳnh 👋
 
-## Introduction
+> Code for food, then code for fun
 
-Hi there,
+- 🇻🇳 I'm a full-stack developer based in Vietnam.
+- 💻 I enjoy working with the LEMP + Node.js stack on Ubuntu.
+- 🌱 I'm currently exploring Go, AI, and cloud computing.
+- 🎵 Outside of coding, I enjoy playing the bamboo flute and piano.
+- 😅 Fun fact: I went from Notepad++ to Sublime Text, then VS Code,
+  tried JetBrains IDEs, and somehow ended up back in VS Code.
 
-- 🎤 I'm Quynh, from Vietnam.
-- 💻 I work as a full stack web developer.
-- 💖 I really enjoy working with the LEMP+Node stack on Ubuntu.
-- 📚 My next journey is to explore Go, AI, Cloud and DevOps.
-- 😅 Fun fact, I used to code in Notepad++ and Sublime Text, then moved to VS Code. I spent some time with JetBrains IDEs, but now I've circled back to VS Code.
-- ❤️ In the near future, I also aspire to become a health mentor.
-- 💬 Ask me anything about software development or health mentoring.
-- 📫 How to reach me?
+## Personal Projects
 
-[![X Badge](https://img.shields.io/badge/-X-black?style=flat-square&logo=X&logoColor=white&link=)](https://x.com/oliverquynh/)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=)](https://www.linkedin.com/in/oliverquynh/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:contact@oliverquynh.com)](mailto:contact@oliverquynh.com)
+- [HapiDeploy](https://github.com/hapideploy/hapideploy) —
+  A Python deployment tool for developers who love simplicity
 
-## My projects
+## Open Source Contributions
 
-- [HapiDeploy](https://github.com/hapideploy/hapideploy) - The Python deployment tool for developers who love simplicity.
+I've contributed to several open-source projects, including:
 
-## I have contributed to
+- [laravel/framework](https://github.com/laravel/framework/pulls?q=is%3Apr+state%3Amerged+author%3Aoliverquynh)
+- [symfony/symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+state%3Amerged+author%3Aoliverquynh)
+- [composer/composer](https://github.com/composer/composer/pulls?q=is%3Apr+state%3Amerged+author%3Aoliverquynh)
+- [inspector-apm/inspector-php](https://github.com/inspector-apm/inspector-php/pulls?q=is%3Apr+state%3Amerged+author%3Aoliverquynh)
+- [inspector-apm/inspector-laravel](https://github.com/inspector-apm/inspector-laravel/pulls?q=is%3Apr+state%3Amerged+author%3Aoliverquynh)
 
-- [laravel/framework](https://github.com/laravel/framework)
-- [symfony/symfony](https://github.com/symfony/symfony)
-- [composer/composer](https://github.com/composer/composer)
-- [inspector-apm/inspector-php](https://github.com/inspector-apm/inspector-php)
-- [inspector-apm/inspector-laravel](https://github.com/inspector-apm/inspector-laravel)
+## Get in Touch
+
+[![X Badge](https://img.shields.io/badge/-X-black?style=flat-square&logo=X&logoColor=white)](https://x.com/oliverquynh/)
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/oliverquynh/)
+[![Email Badge](https://img.shields.io/badge/✉_Email-c14438?style=flat-square)](mailto:contact@oliverquynh.com)
