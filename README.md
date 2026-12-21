@@ -28,4 +28,4 @@ I've contributed to several open-source projects, including:
 
 [![X Badge](https://img.shields.io/badge/-X-black?style=flat-square&logo=X&logoColor=white)](https://x.com/oliverquynh/)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/oliverquynh/)
-[![Email Badge](https://img.shields.io/badge/✉_Email-c14438?style=flat-square)](mailto:seriquynh@gmail.com)
+[![Email Badge](https://img.shields.io/badge/✉_Email-c14438?style=flat-square)](mailto:quynhnx216@gmail.com)
